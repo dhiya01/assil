@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصات التواصل</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-family: 'Cairo', sans-serif;
+overflow: hidden;
+color: gray;
+/* خلفية ذهبية مع نقش كرابس كرتوني */
+background-color: #FFD700;
+background-image:
+radial-gradient(circle at 10% 20%, #fff0, #fff0 5px, #FFB347 6px),
+radial-gradient(circle at 70% 80%, #fff0, #fff0 5px, #FF69B4 6px),
+radial-gradient(circle at 50% 50%, #fff0, #fff0 5px, #FFA500 6px);
+background-size: 150px 150px;
+}
+
+h1 {
+font-size: 3.5em;
+font-weight: 700;
+text-align: center;
+color: #4B4B4B;
+text-shadow: 0 0 10px #fff, 0 0 20px rgba(255, 255, 255, 0.5), 0 0 30px rgba(255, 255, 255, 0.3);
+animation: glow 2s infinite alternate;
+margin-bottom: 60px;
+}
+
+@keyframes glow {
+0% {
+text-shadow: 0 0 10px #fff, 0 0 20px rgba(255, 255, 255, 0.5), 0 0 30px rgba(255, 255, 255, 0.3);
+}
+100% {
+text-shadow: 0 0 20px #fff, 0 0 40px rgba(255, 255, 255, 0.7), 0 0 60px rgba(255, 255, 255, 0.5);
+}
+}
+
+.buttons-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+}
+
+.platform-button {
+width: 300px;
+padding: 18px;
+font-size: 1.3em;
+font-weight: 700;
+color: white;
+text-align: center;
+text-decoration: none;
+border-radius: 15px;
+background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(0,0,0,0.1)), #000;
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+position: relative;
+overflow: hidden;
+transition: all 0.3s ease;
+}
+
+.platform-button::before {
+content: '';
+position: absolute;
+top: -50%;
+left: -50%;
+width: 200%;
+height: 200%;
+background: rgba(255,255,255,0.15);
+transform: rotate(45deg);
+transition: all 0.5s ease;
+}
+
+.platform-button:hover::before {
+top: -20%;
+left: -20%;
+}
+
+.platform-button:hover {
+transform: translateY(-7px) scale(1.08);
+box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+filter: brightness(1.2);
+}
+
+.facebook { background-color: #1877F2; }
+.tiktok { background-color: #010101; }
+.whatsapp { background-color: #25D366; }
+
+.platform-button span { position: relative; z-index: 1; }
+</style>
+</head>
+<body>
+
+<h1>مرحبا بكم</h1>
+
+<div class="buttons-container">
+<a class="platform-button facebook" href="https://www.facebook.com/share/1G6TmfSG78/?mibextid=wwXIfr" target="_blank"><span>فيسبوك</span></a>
+<a class="platform-button tiktok" href="https://www.tiktok.com/@youaf02?_t=ZS-8zTZVyEVICl&_r=1" target="_blank"><span>تيكتوك</span></a>
+<a class="platform-button whatsapp" href="https://wa.me/0550106199" target="_blank"><span>واتساب</span></a>
+</div>
+
+</body>
+</html>
